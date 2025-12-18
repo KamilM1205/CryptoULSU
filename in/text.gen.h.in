@@ -1,0 +1,6 @@
+#ifndef TEXT_GEN_H
+#define TEXT_GEN_H
+
+#define HELP_TEXT "@HELP_TEXT_SOURCE@"
+
+#endif // !TEXT_GEN_H
